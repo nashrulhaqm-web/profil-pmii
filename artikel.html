@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etika Kecerdasan Buatan dalam Perspektif Keadilan Sosial — Warta Saintek PMII</title>
+  <meta name="description" content="Rubrik Warta Saintek PMII Rayon Fakultas Sains dan Teknologi UIN Sunan Gunung Djati Cabang Kota Bandung.">
+  <link rel="icon" type="image/png" href="assets/img/lambang-saintek.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-primary text-on-primary border-b border-on-primary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin h-20 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
+        <!-- Brand: Side-by-side Official Transparent Logos + Title -->
+        <a href="index.html#beranda" class="flex items-center gap-3 sm:gap-gutter-md shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-cyan rounded">
+          <div class="flex items-center gap-2 sm:gap-gutter-sm">
+            <img src="assets/img/lambang-pmii.png" alt="Logo Resmi Pergerakan Mahasiswa Islam Indonesia (PMII)" class="brand-logo-img h-9 sm:h-10">
+            <img src="assets/img/lambang-saintek.png" alt="Logo Resmi PMII Rayon Fakultas Sains dan Teknologi UIN SGD Bandung" class="brand-logo-img h-9 sm:h-10">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-sm sm:text-title-md text-on-primary leading-tight">PMII Rayon Saintek UIN SGD</span>
+            <span class="font-mono text-[11px] sm:text-mono-sm text-electric-cyan">Cabang Kota Bandung</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-6">
+          <a href="index.html#beranda" class="font-label text-label-lg text-on-primary-container hover:text-secondary transition-colors duration-state-change">Beranda</a>
+          <a href="index.html#profil" class="font-label text-label-lg text-on-primary-container hover:text-secondary transition-colors duration-state-change">Profil &amp; Sejarah</a>
+          <a href="struktur.html" class="font-label text-label-lg text-on-primary-container hover:text-secondary transition-colors duration-state-change">Struktur</a>
+          <a href="index.html#kaderisasi" class="font-label text-label-lg text-on-primary-container hover:text-secondary transition-colors duration-state-change">Kaderisasi</a>
+          <a href="pustaka.html" class="font-label text-label-lg text-on-primary-container hover:text-secondary transition-colors duration-state-change">Pustaka</a>
+          <a href="index.html#warta" aria-current="page" class="font-label text-label-lg text-secondary transition-colors duration-state-change">Warta Saintek</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="mapaba.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-secondary text-on-secondary font-label hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-cyan transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">how_to_reg</span>
+            <span data-design-text-token="label-lg">Daftar MAPABA</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-primary-container border border-on-primary/15 text-on-primary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-cyan transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Navigasi Mobile" class="hidden lg:hidden bg-primary border-t border-on-primary/10 px-4 sm:px-page-margin py-4">
+        <div class="max-w-7xl mx-auto flex flex-col gap-1">
+          <a href="index.html#beranda" class="px-3 py-2.5 rounded font-label text-label-lg text-on-primary-container hover:bg-primary-container hover:text-secondary transition-colors">Beranda</a>
+          <a href="index.html#profil" class="px-3 py-2.5 rounded font-label text-label-lg text-on-primary-container hover:bg-primary-container hover:text-secondary transition-colors">Profil &amp; Sejarah</a>
+          <a href="struktur.html" class="px-3 py-2.5 rounded font-label text-label-lg text-on-primary-container hover:bg-primary-container hover:text-secondary transition-colors">Struktur Pengurus</a>
+          <a href="index.html#kaderisasi" class="px-3 py-2.5 rounded font-label text-label-lg text-on-primary-container hover:bg-primary-container hover:text-secondary transition-colors">Kaderisasi</a>
+          <a href="pustaka.html" class="px-3 py-2.5 rounded font-label text-label-lg text-on-primary-container hover:bg-primary-container hover:text-secondary transition-colors">Pustaka &amp; Produk Hukum</a>
+          <a href="index.html#warta" aria-current="page" class="px-3 py-2.5 rounded font-label text-label-lg text-secondary bg-primary-container">Warta Saintek</a>
+          <div class="pt-3 mt-2 border-t border-on-primary/10">
+            <a href="mapaba.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">how_to_reg</span>
+              <span>Daftar MAPABA</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="artikel-detail" class="flex-1">
+
+      <!-- Article Header -->
+      <section class="bg-surface-container-lowest border-b border-outline-variant/60 pt-10 pb-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-page-margin flex flex-col gap-gutter-lg">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-gutter-sm font-body text-body-sm text-on-surface-variant">
+            <a href="index.html" class="hover:text-tertiary transition-colors">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#warta" class="hover:text-tertiary transition-colors">Warta Saintek</a>
+            <span aria-hidden="true">/</span>
+            <span id="article-breadcrumb-cat" class="text-on-surface font-medium">Opini Kader</span>
+          </nav>
+
+          <!-- Metadata Row -->
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <span id="article-category" class="font-label text-label-md text-tertiary bg-tertiary-container px-3 py-1 rounded-full">Opini Kader</span>
+            <span id="article-date" class="font-mono text-mono-sm text-outline tabular-nums">24 Nov 2026</span>
+            <span id="article-readtime" class="font-mono text-mono-sm text-outline">• 5 menit baca</span>
+          </div>
+
+          <h1 id="article-title" class="font-display text-display-lg-mobile lg:text-headline-xl text-primary text-balance">
+            Etika Kecerdasan Buatan dalam Perspektif Keadilan Sosial Mahasiswa
+          </h1>
+
+          <!-- Author Row -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-2">
+            <div class="flex items-center gap-gutter-md">
+              <div id="article-author-initials" class="w-11 h-11 rounded-full bg-primary text-on-primary font-title text-title-md flex items-center justify-center shrink-0">
+                IK
+              </div>
+              <div>
+                <p id="article-author-name" class="font-title text-title-md text-on-surface">Ilham Kurniawan</p>
+                <p id="article-author-role" class="font-body text-body-sm text-on-surface-variant">Biro Intelektual &amp; Riset Saintek • Teknik Informatika</p>
+              </div>
+            </div>
+            <button type="button" onclick="copyArticleLink()" class="self-start sm:self-auto inline-flex items-center gap-gutter-xs px-4 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-md hover:border-tertiary hover:text-tertiary transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+              <span id="copy-label">Salin Tautan</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Article Body & Sidebar -->
+      <section class="py-section bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Main Article Column -->
+          <article class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img id="article-hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAR_fR5T6Yi3z97R6IoPKrvLkyXpKKe7y3Xk4c1hf3dGFZI9Mzg9cz2id31VcO5f4WKt2GU9zTXVPO4LHrY7lqlbjsB2lWRDgQA0oJs54g39-1tEUfPzFWdf09L-2ytEZPRLaKNGUMBgGCeRoDmIasYaOtaDSAClk1hj6W9uKqBNm4UXxp1uTsfaiTuPsOKYIo-DyKF6n3gigggyOgVhytV-EGhlpAgAbQFZmIIhCjjXj4Wk-Bm71DAUeL2_g" alt="Diskusi panel dan forum opini kader PMII Rayon Saintek" class="w-full aspect-video object-cover">
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-6 sm:p-8 flex flex-col gap-gutter-md">
+              <p id="article-lead" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">
+                Perkembangan kecerdasan buatan (AI) generatif dan sistem pengambilan keputusan otomatis telah mengubah lanskap riset di perguruan tinggi secara drastis. Bagi mahasiswa Fakultas Sains dan Teknologi, teknologi ini bukan sekadar alat bantu komputasi, melainkan arena baru yang menuntut kepekaan etis dan keberpihakan sosial.
+              </p>
+
+              <h2 id="article-sub1" class="font-headline text-headline-md text-primary mt-2">Bias Algoritma dan Tanggung Jawab Saintis Muda</h2>
+              <p id="article-p1" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Sering kali kita terjebak pada anggapan bahwa kode pemrograman dan model statistik bersifat netral. Padahal, setiap himpunan data latih membawa jejak ketimpangan sosial yang ada di masyarakat. Tanpa audit etis, otomatisasi justru berisiko memperlebar jurang eksklusi digital bagi kelompok rentan.
+              </p>
+
+              <blockquote class="my-2 pl-5 border-l-4 border-secondary bg-surface p-5 rounded-r-md">
+                <p id="article-quote" class="font-title text-title-md text-primary text-pretty">
+                  "Dalam nalar Dzikir, Fikir, dan Amal Sholeh, kecanggihan algoritma harus selalu tunduk pada nilai kemanusiaan dan keadilan sosial."
+                </p>
+              </blockquote>
+
+              <h2 id="article-sub2" class="font-headline text-headline-md text-primary mt-2">Agenda Riset Kritis di Rayon Saintek</h2>
+              <p id="article-p2" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Melalui Sekolah Riset &amp; Teknologi di PMII Rayon Saintek UIN Sunan Gunung Djati Bandung, kader dari sembilan jurusan didorong untuk tidak hanya menjadi pengguna pasif teknologi impor, tetapi juga perancang solusi lokal—mulai dari sistem pemantauan lingkungan hingga literasi data publik bagi masyarakat Jawa Barat.
+              </p>
+            </div>
+          </article>
+
+          <!-- Sidebar: Related Articles + MAPABA Callout -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-6 flex flex-col gap-gutter-md">
+              <h2 class="font-title text-title-lg text-primary border-b border-outline-variant pb-3">Artikel Terkait</h2>
+
+              <div id="related-articles-list" class="flex flex-col gap-gutter-md">
+                <!-- Related 1 -->
+                <a href="artikel.html?slug=sensor-kualitas-air-iot" class="group flex flex-col gap-2 pb-4 border-b border-outline-variant/60">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-tertiary bg-tertiary-container px-2.5 py-0.5 rounded-full">Riset &amp; Tech</span>
+                    <span class="font-mono text-mono-sm text-outline tabular-nums">18 Nov 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-on-surface group-hover:text-tertiary transition-colors text-balance">
+                    Prototipe Sensor Kualitas Air Berbasis IoT Karya Kolaborasi Kader Elektro &amp; Kimia
+                  </h3>
+                </a>
+
+                <!-- Related 2 -->
+                <a href="artikel.html?slug=konsolidasi-ekologi-bandung-timur" class="group flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-on-secondary-container bg-secondary-container px-2.5 py-0.5 rounded-full">Pergerakan</span>
+                    <span class="font-mono text-mono-sm text-outline tabular-nums">11 Nov 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-on-surface group-hover:text-tertiary transition-colors text-balance">
+                    Konsolidasi Ekologi Bandung Timur: Saintek Mengawal Literasi Lingkungan Kampus
+                  </h3>
+                </a>
+              </div>
+            </div>
+
+            <!-- Compact MAPABA CTA Card -->
+            <div class="bg-primary text-on-primary rounded-md p-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-mono-sm text-electric-cyan">GABUNG BERSAMA KAMI</span>
+              <h3 class="font-headline text-headline-md text-on-primary text-balance">
+                Ingin Berkontribusi di Riset &amp; Pergerakan Saintek?
+              </h3>
+              <p class="font-body text-body-sm text-on-primary-container text-pretty">
+                Daftarkan dirimu pada Masa Penerimaan Anggota Baru (MAPABA) PMII Rayon Saintek UIN SGD Bandung.
+              </p>
+              <a href="mapaba.html" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity">
+                <span>Daftar MAPABA</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-on-primary border-t border-on-primary/10 pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-on-primary/15">
+          <!-- Brand & Secretariat Address -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="assets/img/lambang-pmii.png" alt="Logo Resmi PMII" class="brand-logo-img h-12">
+                <img src="assets/img/lambang-saintek.png" alt="Logo Resmi PMII Rayon Saintek UIN SGD Bandung" class="brand-logo-img h-12">
+              </div>
+              <div>
+                <p class="font-title text-title-md text-on-primary">PMII Rayon Saintek</p>
+                <p class="font-body text-body-sm text-on-primary-container">Komisariat UIN SGD • Cabang Kota Bandung</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-on-primary-container max-w-sm text-pretty">
+              Sekretariat: Jl. A.H. Nasution No. 105, Cipadung, Kec. Cibiru, Kota Bandung, Jawa Barat 40614.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-lg text-secondary mb-1">Tautan Cepat</h3>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <a href="index.html#beranda" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Beranda</a>
+              <a href="index.html#profil" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Profil &amp; Sejarah</a>
+              <a href="struktur.html" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Struktur Pengurus</a>
+              <a href="index.html#kaderisasi" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Kaderisasi</a>
+              <a href="pustaka.html" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Pustaka &amp; Hukum</a>
+              <a href="index.html#warta" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Warta Saintek</a>
+              <a href="artikel.html" class="font-body text-body-sm text-on-primary-container hover:text-on-primary transition-colors">Artikel Utama</a>
+              <a href="mapaba.html" class="font-body text-body-sm text-secondary hover:underline">Daftar MAPABA</a>
+            </div>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-lg text-secondary mb-1">Kanal Resmi</h3>
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="https://instagram.com/pmiisaintek.uinsgd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-sm text-on-primary-container hover:text-electric-cyan transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span>Instagram (@pmiisaintek.uinsgd)</span>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-sm text-on-primary-container hover:text-electric-cyan transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+                <span>YouTube (PMII Saintek TV)</span>
+              </a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-sm text-on-primary-container hover:text-electric-cyan transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+                <span>TikTok (@pmiisaintek.bdg)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-on-primary-container text-center sm:text-left">
+            © 2026 PMII Rayon Saintek UIN SGD Cabang Kota Bandung. Seluruh hak cipta dilindungi.
+          </p>
+          <p class="font-mono text-mono-sm text-electric-cyan">
+            Dzikir • Fikir • Amal Sholeh
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

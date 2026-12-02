@@ -1,0 +1,51 @@
+/* PMII Rayon Saintek UIN SGD — Shared Stylesheet */
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Preserve exact aspect ratios of official emblems */
+.brand-logo-img {
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Smooth anchor offset for sticky 80px header */
+section[id],
+div[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Mobile navigation slide-down transition */
+@keyframes surfaceEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-drawer-open {
+  animation: surfaceEnter 200ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Invalid form field state */
+.input-invalid {
+  border-color: #BA1A1A !important;
+  box-shadow: 0 0 0 1px #BA1A1A;
+}
